@@ -1,7 +1,7 @@
 # Pwede pa yan, 'Wag mo itapon!
 ## Analyzing Fruit and Vegetable Food Loss Across Supply-Chain Stages
 
-A final project for **BUSANALY: Business Analytics** (Section B2)
+A final project for **BUSANALY: Business Analytics**
 
 
 - **Group:** FRUTEGABLES Saviour
